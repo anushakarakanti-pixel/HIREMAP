@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HireMap - Skill Gap Analyzer</title>
+    <link rel="stylesheet" href="hiremap.css">
+</head>
+<body>
+    <div class="container">
+        <h1>HireMap</h1>
+        <p>Upload your resume and job description to find skill gaps.</p>
+
+        <textarea id="resume" placeholder="Paste your resume text here..."></textarea>
+        <textarea id="job" placeholder="Paste the job description here..."></textarea>
+
+        <button onclick="analyzeSkills()">Analyze</button>
+
+        <div id="results"></div>
+    </div>
+
+    <script src="hiremap.js"></script>
+</body>
+</html>
